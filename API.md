@@ -1,5 +1,3 @@
-# API Documentation
-
 This page explains everything about the API and how to use it.
 
 ## API Enpoints
