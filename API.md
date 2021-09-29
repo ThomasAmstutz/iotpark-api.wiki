@@ -1,6 +1,6 @@
 # API Documentation
 
-This file explains everything about the API and how to use it.
+This page explains everything about the API and how to use it.
 
 ## API Enpoints
 
