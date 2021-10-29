@@ -1,4 +1,4 @@
-This page explains everything about the API and how to use it. The API can be accessed from the base URL : https://iotpark.divtec.me/api/
+This page explains everything about the API and how to use it. The API can be accessed from this base URL : https://iotpark.divtec.me/api/
 
 ## API Enpoints
 
