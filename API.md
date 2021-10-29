@@ -7,12 +7,12 @@ The file [IoT Park API.postman_collection.json](https://github.com/ThomasAmstutz
 ### Get
 | URI | Description | State |
 -|-|-|
-| /parkings                       | Return all the parkings in the databse | Done |
-| /parkings/<int\>                | Return a particular parking            | Done |
-| /parkings/<int\>/sensors        | Retourne every sensors in a parking    | Done |
-| /parkings/<int\>/sensors/<int\> | Return one sensor in a parking         | Done |
-| /sensors/<int\>/results         | Return the results of one sensor       | Done |
-| /sensors/<int\>/results/<int\>  | Return one result of one sensor        | Done |
+| /parkings                       | Return all the parkings in the database | Done |
+| /parkings/<int\>                | Return a particular parking             | Done |
+| /parkings/<int\>/sensors        | Retourne every sensors in a parking     | Done |
+| /parkings/<int\>/sensors/<int\> | Return one sensor in a parking          | Done |
+| /sensors/<int\>/results         | Return the results of one sensor        | Done |
+| /sensors/<int\>/results/<int\>  | Return one result of one sensor         | Done |
 
 <br>
 
