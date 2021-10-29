@@ -1,6 +1,6 @@
 This page explains everything about the API and how to use it. The API can be accessed from this base URL : https://iotpark.divtec.me/api/
 
-The file [IoT Park API.postman_collection.json](https://github.com/ThomasAmstutz/iotpark-api/blob/c0b4549c2cbdc6e48d610cc5fdd9c552c5dcb731/src/api/IoT%20Park%20API.postman_collection.json) contains example to use in postman
+The file [IoT Park API.postman_collection.json](https://github.com/ThomasAmstutz/iotpark-api/blob/c0b4549c2cbdc6e48d610cc5fdd9c552c5dcb731/src/api/IoT%20Park%20API.postman_collection.json) contains example to use with Postman.
 
 ## API Enpoints
 
